@@ -1,0 +1,12 @@
+--- Given test cases ---
+Symptoms: ['wet_soil', 'yellow_leaves']
+ Because wet_soil and yellow_leaves -> root_rot -> advice: reduce watering
+Symptoms: ['brown_spots', 'dry_soil', 'yellow_leaves']
+ Because dry_soil and yellow_leaves -> water_shortage -> advice: water the plant daily
+ Because brown_spots -> fungal_infection -> advice: use fungicide
+
+--- My own test cases ---
+Symptoms: ['brown_spots', 'wet_soil']
+ Because brown_spots -> fungal_infection -> advice: use fungicide
+Symptoms: ['yellow_leaves']
+ No rule matched, so no advice can be given.
